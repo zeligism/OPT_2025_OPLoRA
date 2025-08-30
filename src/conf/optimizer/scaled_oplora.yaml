@@ -1,0 +1,16 @@
+name: scaledoplora
+optimizer:
+  _target_: src.oplora.optimizer.ScaledOPLoraOptimizer
+  _partial_: True
+  lr: ${lr}
+  lmbd: ${oplora_lmbd}
+  lookahead_iters: ${oplora_iters}
+
+  damping: ${oplora_damping}
+  betas: ${oplora_betas}
+  kfac_metric: true
+  sqrt_metric: false
+  metric_type: dense  # dense, diagonal, or lowrank
+  loss_reduction: ${oc.select:task.loss_fn.reduction,mean}
+  rank_multiplier: ${oplora_rank_mult}
+  start_precondition_step: 0

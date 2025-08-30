@@ -1,0 +1,18 @@
+torch
+torchvision
+transformers
+datasets
+evaluate
+peft
+tensorboard
+ipykernel
+jupyter
+scipy
+scikit-learn
+matplotlib
+seaborn
+# omegaconf
+hydra-core
+hydra-optuna-sweeper
+hydra-submitit-launcher
+# tbparse
