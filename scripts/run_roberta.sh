@@ -4,7 +4,7 @@
 
 # Environment setup
 export TOKENIZERS_PARALLELISM=false
-export CUDA_VISIBLE_DEVICES=3
+# export CUDA_VISIBLE_DEVICES=3
 
 # Experiment configuration
 model=roberta

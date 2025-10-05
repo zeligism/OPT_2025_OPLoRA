@@ -19,7 +19,7 @@ from hydra.utils import instantiate
 from src.basic_trainer import BasicTrainer
 from src.utils import init_seed
 
-os.environ["CUDA_VISIBLE_DEVICES"] = "4"
+# os.environ["CUDA_VISIBLE_DEVICES"] = "4"
 
 logger = logging.getLogger(__name__)
 
